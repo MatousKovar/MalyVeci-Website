@@ -98,5 +98,11 @@
     "date": "2027-05-29",
     "location": "Újezd u Plánice",
     "description": "Soukromá akce"
+  },
+  {
+    "id": "event-3be4ace9-b4e7-472c-a0cf-3921a922735e",
+    "title": "Kejnický festival strojů",
+    "date": "2027-08-21",
+    "location": "Kejnice"
   }
 ]
