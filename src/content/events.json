@@ -32,25 +32,31 @@
     "id": "event-2026-12-11-firemni-vecirek",
     "title": "Firemní večírek",
     "date": "2026-12-11",
-    "location": "Radošovice"
+    "location": "Radošovice",
+    "description": "soukromý firemní večírek"
   },
   {
     "id": "event-2026-12-12-hradesicky-ples",
-    "title": "Hradešický ples",
+    "title": "Vánoční ples",
     "date": "2026-12-12",
-    "location": "Horažďovice"
+    "location": "Kulturní dům, Horažďovice",
+    "description": "Přijďte s námi oslavit Vánoce na Vánoční ples TJ Sokol Hradešice.\r\nZačátek je ve 20:00 v KD Horažďovice. \r\nLístky si můžete zakoupit na tel.: 721 074 785",
+    "posterPath": "/posters/637565e0-3c92-4fdf-9526-6136f6bfa6ed.jpg"
   },
   {
     "id": "event-2027-01-29-maturitni-ples",
-    "title": "Maturitní ples",
+    "title": "Maturitní ples Oktáva Gymstr",
     "date": "2027-01-29",
-    "location": "Strakonice"
+    "location": "DK Strakonice",
+    "description": "Maturitní ples Oktávy Gymnázia Strakonice\r\nMísto: DK Strakonice\r\nOtevření sálu: 19:00"
   },
   {
     "id": "event-2027-02-20-maturitni-ples",
-    "title": "Maturitní ples",
+    "title": "Maturitní ples 4.A Gymstr",
     "date": "2027-02-20",
-    "location": "Strakonice"
+    "location": "DK Strakonice",
+    "description": "Maturitní ples třídy 4.A Gymnázia Strakonice\r\nMísto: DK Strakonice\r\nOtevření sálu: 19:00",
+    "posterPath": "/posters/0faf251b-1627-4d0b-8085-98aac4eeb999.jpg"
   },
   {
     "id": "event-2027-07-24-poutova-zabava",
@@ -66,16 +72,31 @@
   },
   {
     "id": "event-3accf04f-35d0-4c3b-90af-9dee1c3d8b09",
-    "title": "Předvánoční zábava",
+    "title": "Vánoce v Houbě",
     "date": "2026-12-19",
-    "location": "MC Houba Horažďovice",
-    "description": "Přijďte s náma zahájit Vánoční prázdniny do houby. Začínáme v 21:00"
+    "location": "MC Houba, Horažďovice",
+    "description": "Přijďte s námi zahájit vánoční prázdniny do Houby. \r\nZačátek:  20:00",
+    "posterPath": "/posters/e5b1de7f-cd36-46d1-a705-e7a7e74d79b5.png"
   },
   {
     "id": "event-6d835b55-a101-4a08-bc4c-32d43bf564d8",
-    "title": "Oslava",
+    "title": "Narozeninová oslava",
     "date": "2027-08-28",
     "location": "Kraselov",
+    "description": "Soukromá akce"
+  },
+  {
+    "id": "event-150e616e-fd96-4d2b-b142-975e26082065",
+    "title": "Školní zábava",
+    "date": "2027-04-17",
+    "location": "Záboří",
+    "description": "Detaily brzy..."
+  },
+  {
+    "id": "event-045aed2b-5516-41eb-b062-eeb051476fb5",
+    "title": "Narozeninová oslava",
+    "date": "2027-05-29",
+    "location": "Újezd u Plánice",
     "description": "Soukromá akce"
   }
 ]
