@@ -13,13 +13,13 @@ export default function ONasSection() {
       <div className=" flex text-md md:mx-45 mx-10 sm:my-16 grid sm:grid-cols-1 md:grid-cols-2 gap-4 mb-30 z-10 text-center">
         {/* <p className=" text-center mx-auto max-w-140  leading-relaxed text-gray-100 px-4 py-4 rounded-lg shadow-lg z-10"> */}
         <div className=" text-left text-stone-300 mx-auto max-w-140  leading-relaxed text-gray-100 px-4 py-4 rounded-lg shadow-lg z-10">
-          <p className="mb-3">Jsme Malý Věci! Trochu jiná zábavová kapela.</p>
+          <p className="mb-3">Jsme Malý Věci! Mladá zábavová kapela pro vaše akce.</p>
           <p className="mb-3">
             Naše pětičlenná parta vznikla v roce 2024 ve Strakonicích původně
             jako způsob, jak trávit volný čas s nástroji v ruce. Brzy nás ale
             začalo lákat hrát i pro lidi – a tak jsme už během prvního roku
             existence odehráli 19 akcí, mezi nimi dva firemní večírky, dvě
-            svatby a ještě k tomu zvládli i státnice.
+            svatby a ještě k tomu zvládli i státnice. Dnes máme za sebou už ke stovce akcí a další přibývají.
           </p>
           <p className="text-[#D90000] text-lg mb-3">
             <strong>Řídime se dvěma hlavními motty:</strong>
@@ -28,29 +28,24 @@ export default function ONasSection() {
             <li>
               <strong>Pestrý repertoár</strong> – chceme, aby si na své přišli
               mladší, starší, rockovější i popovější posluchači. Proto hrajeme
-              co nejvíce různých žánrů – od Katy Perry přes Kabáty až po Bon
-              Jovi.
+              co nejvíce různých žánrů – od Katy Perry přes Kabáty až po AC/DC.
             </li>
             <li>
               <strong>Hudba nás musí bavit</strong> - pokud hudba baví kapelu,
               tak to baví i lidi. Naší hlavní motivací je láska k hudbě, kterou
-              často dáváme najevo jak pohybem, tak zapálením při hraní.
+              často dáváme najevo jak pohybem, tak zapálením při hraní. 
+              Zkrátka nestojíme na pódiu jak kůly v plotě.
             </li>
           </ul>
 
           <p className="mb-3">
             Jsme technicky vybavená kapela, vlastníme jak ozvučovací soustavu,
-            tak základní osvětlení, takže váš parket nebude nikdy vypadat nudně.
+            tak osvětlení, takže váš parket nebude nikdy vypadat nudně.
             Zkrátka zníme i vypadáme profesionálně.
           </p>
         </div>
         {/* </p> */}
         <div className=" text-left text-stone-300 mx-auto max-w-140  leading-relaxed text-gray-100 px-4 py-4 rounded-lg shadow-lg z-10">
-          <p className="mb-3">
-            Po domluvě jsme schopni doplnit naše vystoupení i o DJ a náš
-            kytarista se postará i o plakát, který nebude jen obyčejnou
-            pozvánkou, ale skutečně upoutá.
-          </p>
           <p className="mb-3 text-lg">
             {" "}
             <strong className="text-[#D90000]">
