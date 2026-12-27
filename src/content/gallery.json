@@ -299,5 +299,12 @@
     "order": 42,
     "width": 2048,
     "height": 1366
+  },
+  {
+    "id": "gallery-185792bcfa70231f566204cd855abbd62f03b5018f2af2c2b2c0e234b6c07f85",
+    "src": "/gallery/185792bcfa70231f566204cd855abbd62f03b5018f2af2c2b2c0e234b6c07f85.jpg",
+    "order": 43,
+    "width": 1366,
+    "height": 2048
   }
 ]
